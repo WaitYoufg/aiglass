@@ -51,7 +51,7 @@ export default function Footer() {
         className="absolute top-0 left-0 right-0 h-px"
         style={{
           background:
-            "linear-gradient(to right, transparent, rgba(139,92,246,0.3), rgba(59,130,246,0.3), transparent)",
+            "linear-gradient(to right, transparent, rgba(239,68,68,0.3), rgba(59,130,246,0.3), transparent)",
         }}
       />
 
@@ -61,15 +61,15 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <a href="#" className="inline-flex items-center gap-2 mb-5">
               <div className="relative w-7 h-7">
-                <div className="absolute inset-0 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 opacity-80" />
+                <div className="absolute inset-0 rounded-full bg-gradient-to-br from-blue-500 to-red-500 opacity-80" />
                 <div className="absolute inset-[3px] rounded-full bg-[#050508]" />
-                <div className="absolute inset-[4px] rounded-full bg-gradient-to-br from-blue-400 to-violet-500 opacity-60" />
+                <div className="absolute inset-[4px] rounded-full bg-gradient-to-br from-blue-400 to-red-400 opacity-60" />
               </div>
               <span className="text-base font-semibold text-white">
                 Neura
                 <span
                   style={{
-                    background: "linear-gradient(135deg, #60a5fa 0%, #a78bfa 100%)",
+                    background: "linear-gradient(135deg, #60a5fa 0%, #f87171 100%)",
                     WebkitBackgroundClip: "text",
                     WebkitTextFillColor: "transparent",
                     backgroundClip: "text",
@@ -94,7 +94,7 @@ export default function Footer() {
                   <motion.a
                     key={s.label}
                     href={s.href}
-                    whileHover={{ scale: 1.1, borderColor: "rgba(139,92,246,0.5)" }}
+                    whileHover={{ scale: 1.1, borderColor: "rgba(239,68,68,0.5)" }}
                     whileTap={{ scale: 0.95 }}
                     aria-label={s.label}
                     className="w-9 h-9 flex items-center justify-center rounded-xl transition-colors duration-200"

@@ -32,7 +32,7 @@ export default function Hero() {
           className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] h-[500px] rounded-full opacity-20"
           style={{
             background:
-              "radial-gradient(ellipse, rgba(139,92,246,0.5) 0%, rgba(59,130,246,0.3) 40%, transparent 70%)",
+              "radial-gradient(ellipse, rgba(239,68,68,0.5) 0%, rgba(59,130,246,0.3) 40%, transparent 70%)",
             filter: "blur(60px)",
           }}
         />
@@ -60,9 +60,9 @@ export default function Hero() {
             <span
               className="px-4 py-1.5 rounded-full text-xs font-medium tracking-widest uppercase"
               style={{
-                background: "rgba(139,92,246,0.12)",
-                border: "1px solid rgba(139,92,246,0.25)",
-                color: "#a78bfa",
+                background: "rgba(239,68,68,0.12)",
+                border: "1px solid rgba(239,68,68,0.25)",
+                color: "#f87171",
               }}
             >
               AI 驱动智能眼镜
@@ -77,7 +77,7 @@ export default function Hero() {
                 className="block"
                 style={{
                   background:
-                    "linear-gradient(135deg, #ffffff 0%, #a78bfa 50%, #60a5fa 100%)",
+                    "linear-gradient(135deg, #ffffff 0%, #f87171 50%, #60a5fa 100%)",
                   WebkitBackgroundClip: "text",
                   WebkitTextFillColor: "transparent",
                   backgroundClip: "text",
@@ -101,12 +101,12 @@ export default function Hero() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <motion.a
                 href="#product"
-                whileHover={{ scale: 1.03, boxShadow: "0 0 30px rgba(139,92,246,0.4)" }}
+                whileHover={{ scale: 1.03, boxShadow: "0 0 30px rgba(239,68,68,0.4)" }}
                 whileTap={{ scale: 0.97 }}
                 className="px-8 py-3.5 rounded-full text-sm font-medium text-white"
                 style={{
-                  background: "linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%)",
-                  boxShadow: "0 0 20px rgba(139,92,246,0.25)",
+                  background: "linear-gradient(135deg, #3b82f6 0%, #ef4444 100%)",
+                  boxShadow: "0 0 20px rgba(239,68,68,0.25)",
                 }}
               >
                 探索产品
@@ -115,8 +115,8 @@ export default function Hero() {
                 href="#contact"
                 whileHover={{
                   scale: 1.03,
-                  borderColor: "rgba(139,92,246,0.6)",
-                  background: "rgba(139,92,246,0.08)",
+                  borderColor: "rgba(239,68,68,0.6)",
+                  background: "rgba(239,68,68,0.08)",
                 }}
                 whileTap={{ scale: 0.97 }}
                 className="px-8 py-3.5 rounded-full text-sm font-medium text-white/70 hover:text-white transition-colors"
@@ -139,7 +139,7 @@ export default function Hero() {
                   <div
                     className="text-2xl font-bold"
                     style={{
-                      background: "linear-gradient(135deg, #60a5fa 0%, #a78bfa 100%)",
+                      background: "linear-gradient(135deg, #60a5fa 0%, #f87171 100%)",
                       WebkitBackgroundClip: "text",
                       WebkitTextFillColor: "transparent",
                       backgroundClip: "text",
@@ -178,7 +178,7 @@ export default function Hero() {
           transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
           className="w-px h-10"
           style={{
-            background: "linear-gradient(to bottom, rgba(139,92,246,0.6), transparent)",
+            background: "linear-gradient(to bottom, rgba(239,68,68,0.6), transparent)",
           }}
         />
       </motion.div>
@@ -194,7 +194,7 @@ function GlassesVisual() {
         className="absolute inset-0 rounded-full animate-pulse-glow"
         style={{
           background:
-            "radial-gradient(ellipse, rgba(139,92,246,0.15) 0%, rgba(59,130,246,0.08) 50%, transparent 70%)",
+            "radial-gradient(ellipse, rgba(239,68,68,0.15) 0%, rgba(59,130,246,0.08) 50%, transparent 70%)",
         }}
       />
 
@@ -202,8 +202,8 @@ function GlassesVisual() {
       <div
         className="absolute inset-8 rounded-full animate-spin-slow"
         style={{
-          border: "1px solid rgba(139,92,246,0.2)",
-          borderTopColor: "rgba(139,92,246,0.6)",
+          border: "1px solid rgba(239,68,68,0.2)",
+          borderTopColor: "rgba(239,68,68,0.6)",
         }}
       />
       <div
@@ -228,7 +228,7 @@ function GlassesVisual() {
             <rect
               x="8" y="20" width="140" height="80" rx="20"
               stroke="url(#glassGrad1)" strokeWidth="1.5"
-              fill="rgba(139,92,246,0.04)"
+              fill="rgba(239,68,68,0.04)"
             />
             <rect x="16" y="28" width="124" height="64" rx="16"
               fill="url(#lensGrad)" opacity="0.5"
@@ -255,26 +255,26 @@ function GlassesVisual() {
             <line x1="40" y1="64" x2="100" y2="64" stroke="rgba(6,182,212,0.3)" strokeWidth="0.5" />
             <circle cx="125" cy="56" r="4" fill="rgba(6,182,212,0.5)" />
             {/* Right lens AR elements */}
-            <line x1="244" y1="48" x2="320" y2="48" stroke="rgba(139,92,246,0.4)" strokeWidth="0.5" />
-            <line x1="244" y1="56" x2="310" y2="56" stroke="rgba(139,92,246,0.25)" strokeWidth="0.5" />
-            <line x1="244" y1="64" x2="290" y2="64" stroke="rgba(139,92,246,0.3)" strokeWidth="0.5" />
-            <circle cx="232" cy="56" r="4" fill="rgba(139,92,246,0.5)" />
+            <line x1="244" y1="48" x2="320" y2="48" stroke="rgba(239,68,68,0.4)" strokeWidth="0.5" />
+            <line x1="244" y1="56" x2="310" y2="56" stroke="rgba(239,68,68,0.25)" strokeWidth="0.5" />
+            <line x1="244" y1="64" x2="290" y2="64" stroke="rgba(239,68,68,0.3)" strokeWidth="0.5" />
+            <circle cx="232" cy="56" r="4" fill="rgba(239,68,68,0.5)" />
             <defs>
               <linearGradient id="glassGrad1" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stopColor="rgba(139,92,246,0.8)" />
+                <stop offset="0%" stopColor="rgba(239,68,68,0.8)" />
                 <stop offset="100%" stopColor="rgba(59,130,246,0.4)" />
               </linearGradient>
               <linearGradient id="glassGrad2" x1="0" y1="0" x2="1" y2="1">
                 <stop offset="0%" stopColor="rgba(59,130,246,0.8)" />
-                <stop offset="100%" stopColor="rgba(139,92,246,0.4)" />
+                <stop offset="100%" stopColor="rgba(239,68,68,0.4)" />
               </linearGradient>
               <linearGradient id="lensGrad" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stopColor="rgba(139,92,246,0.1)" />
+                <stop offset="0%" stopColor="rgba(239,68,68,0.1)" />
                 <stop offset="100%" stopColor="rgba(6,182,212,0.05)" />
               </linearGradient>
               <linearGradient id="lensGrad2" x1="0" y1="0" x2="1" y2="1">
                 <stop offset="0%" stopColor="rgba(59,130,246,0.1)" />
-                <stop offset="100%" stopColor="rgba(139,92,246,0.05)" />
+                <stop offset="100%" stopColor="rgba(239,68,68,0.05)" />
               </linearGradient>
             </defs>
           </svg>
@@ -299,7 +299,7 @@ function GlassesVisual() {
             backdropFilter: "blur(12px)",
           }}
         >
-          <div className="text-[10px] text-purple-400/80 mb-0.5">AI 处理</div>
+          <div className="text-[10px] text-red-400/80 mb-0.5">AI 处理</div>
           <div className="font-medium">本地加速</div>
         </div>
       </motion.div>
@@ -341,7 +341,7 @@ function FloatingLabel({
       transition={{ delay: 1 + delay, duration: 0.6 }}
       className={`absolute ${position} flex items-center gap-1.5`}
     >
-      <div className="w-1 h-1 rounded-full bg-purple-400" />
+      <div className="w-1 h-1 rounded-full bg-red-400" />
       <span className="text-[11px] text-white/50 tracking-wide">{text}</span>
     </motion.div>
   );

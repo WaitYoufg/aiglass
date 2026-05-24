@@ -25,16 +25,16 @@ const features = [
     title: "视觉理解",
     desc: "通过内置摄像头识别物体、扫描文字、分析场景，AI 为你看见更多。",
     color: "from-purple-500/20 to-pink-500/20",
-    iconColor: "#a78bfa",
-    glowColor: "rgba(139,92,246,0.15)",
+    iconColor: "#f87171",
+    glowColor: "rgba(239,68,68,0.15)",
   },
   {
     icon: FileText,
     title: "会议记录",
     desc: "自动识别语音内容，结构化整理会议要点，让你专注当下，遗忘不再发生。",
     color: "from-indigo-500/20 to-blue-500/20",
-    iconColor: "#818cf8",
-    glowColor: "rgba(99,102,241,0.15)",
+    iconColor: "#f87171",
+    glowColor: "rgba(239,68,68,0.15)",
   },
   {
     icon: Navigation,
@@ -73,7 +73,7 @@ export default function Features() {
         className="absolute top-0 right-0 w-[500px] h-[500px] pointer-events-none"
         style={{
           background:
-            "radial-gradient(ellipse at top right, rgba(139,92,246,0.06) 0%, transparent 70%)",
+            "radial-gradient(ellipse at top right, rgba(239,68,68,0.06) 0%, transparent 70%)",
         }}
       />
 
@@ -87,7 +87,7 @@ export default function Features() {
         >
           <span
             className="inline-block mb-4 text-xs tracking-widest uppercase font-medium"
-            style={{ color: "rgba(139,92,246,0.8)" }}
+            style={{ color: "rgba(239,68,68,0.8)" }}
           >
             核心功能
           </span>
@@ -96,7 +96,7 @@ export default function Features() {
             <span
               className="block"
               style={{
-                background: "linear-gradient(135deg, #ffffff 0%, #a78bfa 50%, #60a5fa 100%)",
+                background: "linear-gradient(135deg, #ffffff 0%, #f87171 50%, #60a5fa 100%)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",

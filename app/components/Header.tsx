@@ -43,9 +43,9 @@ export default function Header() {
               whileHover={{ opacity: 0.85 }}
             >
               <div className="relative w-8 h-8">
-                <div className="absolute inset-0 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 opacity-80" />
+                <div className="absolute inset-0 rounded-full bg-gradient-to-br from-blue-500 to-red-500 opacity-80" />
                 <div className="absolute inset-[3px] rounded-full bg-[#050508]" />
-                <div className="absolute inset-[5px] rounded-full bg-gradient-to-br from-blue-400 to-violet-500 opacity-60" />
+                <div className="absolute inset-[5px] rounded-full bg-gradient-to-br from-blue-400 to-red-400 opacity-60" />
               </div>
               <span className="text-lg font-semibold tracking-tight text-white">
                 Neura<span className="gradient-text-blue">Lens</span>
@@ -74,8 +74,8 @@ export default function Header() {
                 className="relative px-5 py-2 rounded-full text-sm font-medium text-white overflow-hidden"
                 style={{
                   background:
-                    "linear-gradient(135deg, rgba(59,130,246,0.9) 0%, rgba(139,92,246,0.9) 100%)",
-                  boxShadow: "0 0 20px rgba(139,92,246,0.3)",
+                    "linear-gradient(135deg, rgba(59,130,246,0.9) 0%, rgba(239,68,68,0.9) 100%)",
+                  boxShadow: "0 0 20px rgba(239,68,68,0.3)",
                 }}
               >
                 预约演示
@@ -121,7 +121,7 @@ export default function Header() {
                 className="mt-2 w-full text-center px-5 py-3 rounded-full text-sm font-medium text-white"
                 style={{
                   background:
-                    "linear-gradient(135deg, rgba(59,130,246,0.9) 0%, rgba(139,92,246,0.9) 100%)",
+                    "linear-gradient(135deg, rgba(59,130,246,0.9) 0%, rgba(239,68,68,0.9) 100%)",
                 }}
               >
                 预约演示

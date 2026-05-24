@@ -43,7 +43,7 @@ export default function ProductShowcase() {
         >
           <span
             className="inline-block mb-4 text-xs tracking-widest uppercase font-medium"
-            style={{ color: "rgba(139,92,246,0.8)" }}
+            style={{ color: "rgba(239,68,68,0.8)" }}
           >
             产品展示
           </span>
@@ -52,7 +52,7 @@ export default function ProductShowcase() {
             <br />
             <span
               style={{
-                background: "linear-gradient(135deg, #ffffff 0%, #a78bfa 50%, #60a5fa 100%)",
+                background: "linear-gradient(135deg, #ffffff 0%, #f87171 50%, #60a5fa 100%)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
@@ -92,7 +92,7 @@ export default function ProductShowcase() {
                 <div
                   className="h-px flex-1 min-w-[40px]"
                   style={{
-                    background: "linear-gradient(to right, transparent, rgba(139,92,246,0.4))",
+                    background: "linear-gradient(to right, transparent, rgba(239,68,68,0.4))",
                   }}
                 />
               )}
@@ -126,7 +126,7 @@ export default function ProductShowcase() {
               initial={{ opacity: 0, y: 24 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6, delay: 0.6 + i * 0.1 }}
-              whileHover={{ y: -4, borderColor: "rgba(139,92,246,0.3)" }}
+              whileHover={{ y: -4, borderColor: "rgba(239,68,68,0.3)" }}
               className="p-6 rounded-2xl text-center transition-all duration-300"
               style={{
                 background: "rgba(255,255,255,0.025)",
@@ -137,7 +137,7 @@ export default function ProductShowcase() {
               <div
                 className="text-3xl font-bold mb-2"
                 style={{
-                  background: "linear-gradient(135deg, #60a5fa 0%, #a78bfa 100%)",
+                  background: "linear-gradient(135deg, #60a5fa 0%, #f87171 100%)",
                   WebkitBackgroundClip: "text",
                   WebkitTextFillColor: "transparent",
                   backgroundClip: "text",
@@ -162,7 +162,7 @@ function ProductModel() {
       <div
         className="absolute bottom-0 left-1/2 -translate-x-1/2 w-3/4 h-20 pointer-events-none"
         style={{
-          background: "radial-gradient(ellipse, rgba(139,92,246,0.3) 0%, transparent 70%)",
+          background: "radial-gradient(ellipse, rgba(239,68,68,0.3) 0%, transparent 70%)",
           filter: "blur(20px)",
         }}
       />
@@ -183,7 +183,7 @@ function ProductModel() {
           rx="24"
           stroke="url(#prodGrad1)"
           strokeWidth="1.5"
-          fill="rgba(139,92,246,0.035)"
+          fill="rgba(239,68,68,0.035)"
         />
         {/* Left lens highlight */}
         <path
@@ -245,13 +245,13 @@ function ProductModel() {
         <circle cx="110" cy="67" r="2" fill="rgba(6,182,212,0.4)" />
 
         {/* Right lens: navigation/info elements */}
-        <circle cx="380" cy="80" r="30" fill="none" stroke="rgba(139,92,246,0.2)" strokeWidth="0.8" />
-        <circle cx="380" cy="80" r="20" fill="none" stroke="rgba(139,92,246,0.3)" strokeWidth="0.8" />
-        <circle cx="380" cy="80" r="4" fill="rgba(139,92,246,0.6)" />
-        <line x1="380" y1="50" x2="380" y2="56" stroke="rgba(139,92,246,0.5)" strokeWidth="1" />
-        <line x1="380" y1="104" x2="380" y2="110" stroke="rgba(139,92,246,0.5)" strokeWidth="1" />
-        <line x1="350" y1="80" x2="356" y2="80" stroke="rgba(139,92,246,0.5)" strokeWidth="1" />
-        <line x1="404" y1="80" x2="410" y2="80" stroke="rgba(139,92,246,0.5)" strokeWidth="1" />
+        <circle cx="380" cy="80" r="30" fill="none" stroke="rgba(239,68,68,0.2)" strokeWidth="0.8" />
+        <circle cx="380" cy="80" r="20" fill="none" stroke="rgba(239,68,68,0.3)" strokeWidth="0.8" />
+        <circle cx="380" cy="80" r="4" fill="rgba(239,68,68,0.6)" />
+        <line x1="380" y1="50" x2="380" y2="56" stroke="rgba(239,68,68,0.5)" strokeWidth="1" />
+        <line x1="380" y1="104" x2="380" y2="110" stroke="rgba(239,68,68,0.5)" strokeWidth="1" />
+        <line x1="350" y1="80" x2="356" y2="80" stroke="rgba(239,68,68,0.5)" strokeWidth="1" />
+        <line x1="404" y1="80" x2="410" y2="80" stroke="rgba(239,68,68,0.5)" strokeWidth="1" />
 
         {/* Sensor dot on bridge */}
         <circle cx="240" cy="73" r="2.5" fill="rgba(255,255,255,0.15)" />
@@ -259,12 +259,12 @@ function ProductModel() {
 
         <defs>
           <linearGradient id="prodGrad1" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="rgba(139,92,246,0.9)" />
+            <stop offset="0%" stopColor="rgba(239,68,68,0.9)" />
             <stop offset="100%" stopColor="rgba(59,130,246,0.5)" />
           </linearGradient>
           <linearGradient id="prodGrad2" x1="0" y1="0" x2="1" y2="1">
             <stop offset="0%" stopColor="rgba(59,130,246,0.9)" />
-            <stop offset="100%" stopColor="rgba(139,92,246,0.5)" />
+            <stop offset="100%" stopColor="rgba(239,68,68,0.5)" />
           </linearGradient>
         </defs>
       </svg>

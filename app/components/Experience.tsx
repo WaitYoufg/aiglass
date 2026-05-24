@@ -19,18 +19,18 @@ const scenes = [
     title: "商务会议",
     desc: "自动记录会议要点，识别关键决策，会后即刻生成结构化摘要，专注不遗忘。",
     gradient: "from-purple-600/15 to-violet-600/10",
-    borderColor: "rgba(139,92,246,0.2)",
-    iconColor: "#a78bfa",
-    accent: "rgba(139,92,246,0.3)",
+    borderColor: "rgba(239,68,68,0.2)",
+    iconColor: "#f87171",
+    accent: "rgba(239,68,68,0.3)",
   },
   {
     icon: BookOpen,
     title: "学习成长",
     desc: "扫描词汇即时解析，朗读内容同步字幕，将碎片时间转化为深度学习体验。",
     gradient: "from-indigo-600/15 to-blue-600/10",
-    borderColor: "rgba(99,102,241,0.2)",
-    iconColor: "#818cf8",
-    accent: "rgba(99,102,241,0.3)",
+    borderColor: "rgba(239,68,68,0.2)",
+    iconColor: "#f87171",
+    accent: "rgba(239,68,68,0.3)",
   },
   {
     icon: MapPin,
@@ -77,7 +77,7 @@ export default function Experience() {
         >
           <span
             className="inline-block mb-4 text-xs tracking-widest uppercase font-medium"
-            style={{ color: "rgba(139,92,246,0.8)" }}
+            style={{ color: "rgba(239,68,68,0.8)" }}
           >
             使用场景
           </span>
@@ -86,7 +86,7 @@ export default function Experience() {
             <span
               className="block"
               style={{
-                background: "linear-gradient(135deg, #ffffff 0%, #a78bfa 50%, #60a5fa 100%)",
+                background: "linear-gradient(135deg, #ffffff 0%, #f87171 50%, #60a5fa 100%)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
@@ -118,14 +118,14 @@ export default function Experience() {
               className="h-full min-h-[200px] flex flex-col items-center justify-center p-8 rounded-2xl text-center"
               style={{
                 background:
-                  "linear-gradient(135deg, rgba(139,92,246,0.08) 0%, rgba(59,130,246,0.08) 100%)",
-                border: "1px solid rgba(139,92,246,0.15)",
+                  "linear-gradient(135deg, rgba(239,68,68,0.08) 0%, rgba(59,130,246,0.08) 100%)",
+                border: "1px solid rgba(239,68,68,0.15)",
               }}
             >
               <div
                 className="text-3xl font-bold mb-2"
                 style={{
-                  background: "linear-gradient(135deg, #a78bfa 0%, #60a5fa 100%)",
+                  background: "linear-gradient(135deg, #f87171 0%, #60a5fa 100%)",
                   WebkitBackgroundClip: "text",
                   WebkitTextFillColor: "transparent",
                   backgroundClip: "text",
@@ -136,11 +136,11 @@ export default function Experience() {
               <p className="text-sm text-white/40 mb-6">NeuraLens 适应你的生活方式</p>
               <motion.a
                 href="#contact"
-                whileHover={{ scale: 1.04, boxShadow: "0 0 20px rgba(139,92,246,0.3)" }}
+                whileHover={{ scale: 1.04, boxShadow: "0 0 20px rgba(239,68,68,0.3)" }}
                 whileTap={{ scale: 0.97 }}
                 className="px-6 py-2.5 rounded-full text-sm font-medium text-white"
                 style={{
-                  background: "linear-gradient(135deg, #8b5cf6 0%, #3b82f6 100%)",
+                  background: "linear-gradient(135deg, #ef4444 0%, #3b82f6 100%)",
                 }}
               >
                 探索更多

@@ -30,7 +30,7 @@ export default function Vision() {
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            "radial-gradient(ellipse at 30% 50%, rgba(139,92,246,0.08) 0%, transparent 60%), radial-gradient(ellipse at 70% 50%, rgba(59,130,246,0.06) 0%, transparent 60%)",
+            "radial-gradient(ellipse at 30% 50%, rgba(239,68,68,0.08) 0%, transparent 60%), radial-gradient(ellipse at 70% 50%, rgba(59,130,246,0.06) 0%, transparent 60%)",
         }}
       />
 
@@ -44,7 +44,7 @@ export default function Vision() {
           >
             <span
               className="inline-block mb-5 text-xs tracking-widest uppercase font-medium"
-              style={{ color: "rgba(139,92,246,0.8)" }}
+              style={{ color: "rgba(239,68,68,0.8)" }}
             >
               品牌愿景
             </span>
@@ -53,7 +53,7 @@ export default function Vision() {
               <br />
               <span
                 style={{
-                  background: "linear-gradient(135deg, #ffffff 0%, #a78bfa 60%, #60a5fa 100%)",
+                  background: "linear-gradient(135deg, #ffffff 0%, #f87171 60%, #60a5fa 100%)",
                   WebkitBackgroundClip: "text",
                   WebkitTextFillColor: "transparent",
                   backgroundClip: "text",
@@ -67,7 +67,7 @@ export default function Vision() {
             <div
               className="mt-8 w-20 h-px"
               style={{
-                background: "linear-gradient(to right, rgba(139,92,246,0.6), transparent)",
+                background: "linear-gradient(to right, rgba(239,68,68,0.6), transparent)",
               }}
             />
           </motion.div>
@@ -103,7 +103,7 @@ export default function Vision() {
                   <div
                     className="text-3xl font-bold mb-1"
                     style={{
-                      background: "linear-gradient(135deg, #60a5fa 0%, #a78bfa 100%)",
+                      background: "linear-gradient(135deg, #60a5fa 0%, #f87171 100%)",
                       WebkitBackgroundClip: "text",
                       WebkitTextFillColor: "transparent",
                       backgroundClip: "text",
@@ -130,7 +130,7 @@ export default function Vision() {
             className="relative p-10 lg:p-14 rounded-3xl overflow-hidden"
             style={{
               background:
-                "linear-gradient(135deg, rgba(139,92,246,0.06) 0%, rgba(59,130,246,0.06) 100%)",
+                "linear-gradient(135deg, rgba(239,68,68,0.06) 0%, rgba(59,130,246,0.06) 100%)",
               border: "1px solid rgba(255,255,255,0.07)",
             }}
           >
@@ -139,7 +139,7 @@ export default function Vision() {
               className="absolute top-0 right-0 w-40 h-40 pointer-events-none"
               style={{
                 background:
-                  "radial-gradient(ellipse at top right, rgba(139,92,246,0.15) 0%, transparent 70%)",
+                  "radial-gradient(ellipse at top right, rgba(239,68,68,0.15) 0%, transparent 70%)",
               }}
             />
             <div
@@ -154,7 +154,7 @@ export default function Vision() {
               "让 AI 成为你眼前的
               <span
                 style={{
-                  background: "linear-gradient(135deg, #a78bfa 0%, #60a5fa 100%)",
+                  background: "linear-gradient(135deg, #f87171 0%, #60a5fa 100%)",
                   WebkitBackgroundClip: "text",
                   WebkitTextFillColor: "transparent",
                   backgroundClip: "text",

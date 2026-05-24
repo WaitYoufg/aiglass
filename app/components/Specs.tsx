@@ -24,7 +24,7 @@ const specs = [
     label: "显示",
     value: "微型 AR 镜片",
     detail: "高分辨率光波导显示",
-    color: "#a78bfa",
+    color: "#f87171",
   },
   {
     icon: Volume2,
@@ -75,7 +75,7 @@ export default function Specs() {
         className="absolute top-0 left-0 right-0 h-px pointer-events-none"
         style={{
           background:
-            "linear-gradient(to right, transparent, rgba(139,92,246,0.3), transparent)",
+            "linear-gradient(to right, transparent, rgba(239,68,68,0.3), transparent)",
         }}
       />
 
@@ -89,7 +89,7 @@ export default function Specs() {
         >
           <span
             className="inline-block mb-4 text-xs tracking-widest uppercase font-medium"
-            style={{ color: "rgba(139,92,246,0.8)" }}
+            style={{ color: "rgba(239,68,68,0.8)" }}
           >
             产品规格
           </span>
@@ -98,7 +98,7 @@ export default function Specs() {
             <span
               className="block"
               style={{
-                background: "linear-gradient(135deg, #ffffff 0%, #a78bfa 50%, #60a5fa 100%)",
+                background: "linear-gradient(135deg, #ffffff 0%, #f87171 50%, #60a5fa 100%)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
@@ -126,15 +126,15 @@ export default function Specs() {
             className="sm:col-span-2 lg:col-span-3 xl:col-span-1 relative p-7 rounded-2xl overflow-hidden"
             style={{
               background:
-                "linear-gradient(135deg, rgba(139,92,246,0.08) 0%, rgba(59,130,246,0.08) 100%)",
-              border: "1px solid rgba(139,92,246,0.15)",
+                "linear-gradient(135deg, rgba(239,68,68,0.08) 0%, rgba(59,130,246,0.08) 100%)",
+              border: "1px solid rgba(239,68,68,0.15)",
             }}
           >
             <div
               className="absolute top-0 right-0 w-32 h-32 pointer-events-none"
               style={{
                 background:
-                  "radial-gradient(ellipse at top right, rgba(139,92,246,0.2) 0%, transparent 70%)",
+                  "radial-gradient(ellipse at top right, rgba(239,68,68,0.2) 0%, transparent 70%)",
               }}
             />
             <p className="text-xs text-white/30 uppercase tracking-widest mb-3">整体体验</p>

@@ -15,7 +15,7 @@ export default function CTA() {
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            "radial-gradient(ellipse at 50% 60%, rgba(139,92,246,0.18) 0%, rgba(59,130,246,0.12) 40%, transparent 70%)",
+            "radial-gradient(ellipse at 50% 60%, rgba(239,68,68,0.18) 0%, rgba(59,130,246,0.12) 40%, transparent 70%)",
         }}
       />
       <div
@@ -32,7 +32,7 @@ export default function CTA() {
         className="absolute top-1/2 left-1/4 -translate-y-1/2 w-[400px] h-[400px] rounded-full pointer-events-none animate-float-slow"
         style={{
           background:
-            "radial-gradient(ellipse, rgba(139,92,246,0.12) 0%, transparent 70%)",
+            "radial-gradient(ellipse, rgba(239,68,68,0.12) 0%, transparent 70%)",
           filter: "blur(60px)",
         }}
       />
@@ -51,7 +51,7 @@ export default function CTA() {
         className="absolute top-0 left-0 right-0 h-px"
         style={{
           background:
-            "linear-gradient(to right, transparent, rgba(139,92,246,0.4), rgba(59,130,246,0.4), transparent)",
+            "linear-gradient(to right, transparent, rgba(239,68,68,0.4), rgba(59,130,246,0.4), transparent)",
         }}
       />
 
@@ -63,14 +63,14 @@ export default function CTA() {
           transition={{ duration: 0.7 }}
           className="flex items-center justify-center gap-2 mb-8"
         >
-          <Sparkles size={14} className="text-purple-400" />
+          <Sparkles size={14} className="text-red-400" />
           <span
             className="text-xs tracking-widest uppercase font-medium"
-            style={{ color: "rgba(139,92,246,0.8)" }}
+            style={{ color: "rgba(239,68,68,0.8)" }}
           >
             加入未来
           </span>
-          <Sparkles size={14} className="text-purple-400" />
+          <Sparkles size={14} className="text-red-400" />
         </motion.div>
 
         {/* Main headline */}
@@ -84,7 +84,7 @@ export default function CTA() {
           <span
             className="block"
             style={{
-              background: "linear-gradient(135deg, #ffffff 0%, #a78bfa 45%, #60a5fa 100%)",
+              background: "linear-gradient(135deg, #ffffff 0%, #f87171 45%, #60a5fa 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -122,12 +122,12 @@ export default function CTA() {
             }}
           />
           <motion.button
-            whileHover={{ scale: 1.04, boxShadow: "0 0 30px rgba(139,92,246,0.45)" }}
+            whileHover={{ scale: 1.04, boxShadow: "0 0 30px rgba(239,68,68,0.45)" }}
             whileTap={{ scale: 0.97 }}
             className="w-full sm:w-auto flex items-center justify-center gap-2 px-7 py-3.5 rounded-full text-sm font-semibold text-white whitespace-nowrap"
             style={{
-              background: "linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%)",
-              boxShadow: "0 0 20px rgba(139,92,246,0.3)",
+              background: "linear-gradient(135deg, #3b82f6 0%, #ef4444 100%)",
+              boxShadow: "0 0 20px rgba(239,68,68,0.3)",
             }}
           >
             申请早鸟资格
